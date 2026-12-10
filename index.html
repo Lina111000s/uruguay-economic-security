@@ -1,93 +1,35 @@
 <!doctype html>
 <html lang="uk">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#123b63">
-  <meta name="description" content="Аналіз економічної безпеки Уругваю за 2015–2024 роки">
-  <title>Економічна безпека Уругваю · 2015–2024</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <meta name="description" content="Аналітичний сайт про економічну безпеку Уругваю за 2015–2024 роки">
+  <title>Економічна безпека Уругваю | Аналітичний огляд</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=PT+Serif:wght@700&display=swap" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="topbar">
-    <a class="identity" href="#top" aria-label="На початок"><span class="identity-mark">ЛВ</span><span><strong>Вовенко Ліна</strong><small>ДТЕУ · 1-23</small></span></a>
-    <button class="menu-button" type="button" aria-label="Меню" aria-expanded="false">☰</button>
-    <nav class="nav"><a class="active" href="#top">Огляд</a><a href="#indicators">Показники</a><a href="#analysis">Аналіз</a><a href="#sources">Джерела</a></nav>
-  </header>
-
+  <div class="reading-progress" aria-hidden="true"><span></span></div>
+  <header class="topbar"><a class="identity" href="#top"><span class="identity-mark">ЛВ</span><span><strong>Вовенко Ліна</strong><small>ДТЕУ · 1-23</small></span></a><button class="menu-button" type="button" aria-label="Відкрити меню" aria-expanded="false">☰</button><nav class="nav" aria-label="Навігація"><a class="active" href="#top">Огляд</a><a href="#indicators">Показники</a><a href="#analysis">Аналіз</a><a href="#sources">Джерела</a></nav></header>
   <main id="top">
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow">Аналітичне дослідження · Уругвай</p>
-        <h1>Економічна<br><em>безпека держави</em></h1>
-        <p class="subtitle">Комплексна оцінка макроекономічних, соціальних і зовнішньоекономічних чинників за 2015–2024 роки.</p>
-        <div class="hero-actions"><a class="button primary" href="#indicators">Дивитися показники</a><a class="button link" href="#author">Про автора ↓</a></div>
-      </div>
-      <aside class="hero-panel">
-        <div class="flag"><span></span><span></span><span></span></div>
-        <div class="panel-year">2015—2024</div>
-        <p>Країна дослідження</p>
-        <h2>Уругвай</h2>
-        <div class="panel-facts"><div><span>Столиця</span><strong>Монтевідео</strong></div><div><span>Регіон</span><strong>Південна Америка</strong></div></div>
-      </aside>
+    <section class="hero"><div class="hero-copy"><p class="eyebrow">Аналітичне дослідження · Уругвай</p><h1>Економічна<br><em>безпека держави</em></h1><p class="subtitle">Комплексна оцінка макроекономічної стійкості, державних фінансів, зовнішнього сектору та соціального розвитку за 2015–2024 роки.</p><div class="hero-actions"><a class="button primary" href="#indicators">Дивитися показники</a><button class="button print-button" type="button">Зберегти / друк</button></div></div><aside class="hero-panel"><div class="flag" aria-hidden="true"><span></span><span></span><span></span></div><div class="panel-year">2015—2024</div><p>Країна дослідження</p><h2>Уругвай</h2><div class="panel-facts"><div><span>Столиця</span><strong>Монтевідео</strong></div><div><span>Регіон</span><strong>Південна Америка</strong></div></div></aside></section>
+
+    <section class="summary-strip reveal" aria-label="Ключові висновки"><article><span>01</span><h3>Пандемійний шок</h3><p>У 2020 році ВВП скоротився, а борг і безробіття зросли.</p></article><article><span>02</span><h3>Зовнішня стійкість</h3><p>Експорт переважно покрив імпорт у досліджуваному ряді.</p></article><article><span>03</span><h3>Соціальний розвиток</h3><p>Дитяча смертність знизилася з 6,6 до 5,4 на 1000.</p></article></section>
+
+    <section class="section" id="indicators"><div class="section-heading reveal"><p class="kicker">Числовий огляд</p><h2>Ключові показники</h2><p>Ряди мають різну доступність і методологію. Новіші значення позначено як доступні на момент дослідження.</p></div>
+      <div class="metric-grid reveal"><article class="metric"><div class="metric-icon">GDP</div><div><span>Зростання ВВП у 2024</span><strong>3,1 %</strong></div></article><article class="metric"><div class="metric-icon red">%</div><div><span>Інфляція у 2024</span><strong>4,8 %</strong></div></article><article class="metric"><div class="metric-icon">%</div><div><span>Безробіття у 2024</span><strong>8,5 %</strong></div></article><article class="metric"><div class="metric-icon red">B</div><div><span>Борг центрального уряду</span><strong>65,31 % ВВП</strong></div></article></div>
+      <div class="chart-grid reveal"><article class="chart-card"><div class="card-title"><div><p>Макроекономіка</p><h3>Реальний ВВП</h3></div><span>2015—2024</span></div><div class="chart-wrap"><canvas id="gdpChart"></canvas></div></article><article class="chart-card"><div class="card-title"><div><p>Ринок праці й ціни</p><h3>Інфляція та безробіття</h3></div><span>%</span></div><div class="chart-wrap"><canvas id="macroChart"></canvas></div></article></div>
+      <article class="table-card reveal"><div class="card-title"><div><p>Макродані</p><h3>Основна динаміка</h3></div><button class="csv-button" type="button" data-table="macroTable">Експорт CSV</button></div><div class="table-scroll"><table id="macroData"><thead><tr><th>Рік</th><th>ВВП, %</th><th>Інфляція, %</th><th>Безробіття, %</th><th>Борг, % ВВП</th><th>Резерви, оц. млрд дол.</th></tr></thead><tbody id="macroTable"></tbody></table></div></article>
+      <article class="table-card wide-table reveal"><div class="card-title"><div><p>Соціальні й зовнішні ряди</p><h3>Комплексні показники</h3></div><div class="table-tools"><label for="tableFilter">Фільтр</label><input id="tableFilter" type="search" placeholder="Наприклад: смертність"></div></div><div class="table-scroll"><table id="extraData"><thead><tr><th>Показник</th><th>2015</th><th>2016</th><th>2017</th><th>2018</th><th>2019</th><th>2020</th><th>2021</th><th>2022</th><th>2023</th><th>2024</th></tr></thead><tbody id="extraTable"></tbody></table></div></article>
     </section>
 
-    <section class="summary-strip" aria-label="Ключові висновки">
-      <article><span>01</span><h3>Пандемійний шок</h3><p>2020 рік відзначився падінням ВВП і зростанням державного боргу.</p></article>
-      <article><span>02</span><h3>Торговельна стійкість</h3><p>Експорт переважає імпорт в розрахунковому ряді покриття.</p></article>
-      <article><span>03</span><h3>Соціальна динаміка</h3><p>Смертність переважно зменшується, а очікувана тривалість життя зростає.</p></article>
-    </section>
+    <section class="section analysis-section" id="analysis"><div class="section-heading reveal"><p class="kicker">Аналітика</p><h2>Що показують дані</h2></div><div class="analysis-grid reveal"><article><span>01</span><h3>ВВП і зайнятість</h3><p>У 2020 році ВВП скоротився приблизно на 6,9 %, а безробіття підвищилося до 10,4 %. У 2021–2022 роках відбулося відновлення, однак темпи наступних років залишилися нерівномірними.</p></article><article><span>02</span><h3>Фінансовий борг</h3><p>Центральний державний борг зріс із 47,28 % ВВП у 2015 році до 65,31 % у 2024 році, підвищуючи чутливість до відсоткових ставок і валютних коливань.</p></article><article><span>03</span><h3>Зовнішній сектор</h3><p>Коефіцієнт покриття імпорту експортом переважно перевищував одиницю. Це позитивно для платіжного балансу, але не усуває ризик коливань попиту й цін.</p></article><article><span>04</span><h3>Соціальний потенціал</h3><p>Дитяча й новонароджувальна смертність переважно знижувалася, а витрати на НДДКР росли до 2023 року. Це формує сприятливі довгострокові передумови розвитку.</p></article></div><aside class="method reveal"><p class="kicker">Методична позначка</p><h3>Як читати оцінку</h3><p>Для показників зі встановленими порогами використовуються усталені методології та джерела. Решта рядів інтерпретується за фактичної динамікою без довільних міток «норма» чи «загроза».</p></aside></section>
 
-    <section class="section" id="indicators">
-      <div class="section-heading"><p class="kicker">Числовий огляд</p><h2>Ключові показники</h2><p>Окремі ряди мають різну доступність. Для 2024 року використовуються останні доступні дані або офіційні оцінки.</p></div>
-      <div class="metric-grid">
-        <article class="metric"><div class="metric-icon">GDP</div><div><span>Зростання ВВП у 2024</span><strong>3,1 %</strong></div></article>
-        <article class="metric"><div class="metric-icon red">%</div><div><span>Інфляція у 2024</span><strong>4,8 %</strong></div></article>
-        <article class="metric"><div class="metric-icon">%</div><div><span>Безробіття у 2024</span><strong>8,5 %</strong></div></article>
-        <article class="metric"><div class="metric-icon red">B</div><div><span>Центральний борг у 2024</span><strong>65,31 % ВВП</strong></div></article>
-      </div>
+    <section class="section author-section" id="author"><div class="author-card reveal"><div class="portrait">ЛВ</div><div><p class="kicker">Про автора</p><h2>Вовенко Ліна Анатоліївна</h2><p>Студентка 1-го курсу факультету міжнародної торгівлі та права Державного торговельно-економічного університету. Спеціальність: «Міжнародні відносини та економічна дипломатія», група 1-23.</p><p class="interests">Цікаві напрями: міжнародна торгівля, світова економіка, економічна дипломатія, історія та іноземні мови.</p></div></div></section>
 
-      <div class="chart-grid">
-        <article class="chart-card"><div class="card-title"><div><p>Макроекономіка</p><h3>Реальний ВВП</h3></div><span>2015—2024</span></div><div class="chart-wrap"><canvas id="gdpChart"></canvas></div></article>
-        <article class="chart-card"><div class="card-title"><div><p>Ринок праці й ціни</p><h3>Інфляція та безробіття</h3></div><span>%</span></div><div class="chart-wrap"><canvas id="macroChart"></canvas></div></article>
-      </div>
-
-      <article class="table-card">
-        <div class="card-title"><div><p>Макродані</p><h3>Основна динаміка</h3></div><span>Уругвай</span></div>
-        <div class="table-scroll"><table><thead><tr><th>Рік</th><th>ВВП, %</th><th>Інфляція, %</th><th>Безробіття, %</th><th>Борг, % ВВП</th><th>Резерви, оц. млрд дол.</th></tr></thead><tbody id="macroTable"></tbody></table></div>
-      </article>
-
-      <article class="table-card wide-table">
-        <div class="card-title"><div><p>Соціальні й зовнішні ряди</p><h3>Комплексні показники</h3></div><span>2015—2024</span></div>
-        <div class="table-scroll"><table><thead><tr><th>Показник</th><th>2015</th><th>2016</th><th>2017</th><th>2018</th><th>2019</th><th>2020</th><th>2021</th><th>2022</th><th>2023</th><th>2024</th></tr></thead><tbody id="extraTable"></tbody></table></div>
-      </article>
-    </section>
-
-    <section class="section analysis-section" id="analysis">
-      <div class="section-heading"><p class="kicker">Аналітика</p><h2>Що показують дані</h2></div>
-      <div class="analysis-grid">
-        <article><span>01</span><h3>ВВП і зайнятість</h3><p>У 2020 році ВВП скоротився приблизно на 6,9 %, а безробіття підвищилося до 10,4 %. У 2021–2022 роках відбулося відновлення, однак темпи у наступні роки стали нерівномірними.</p></article>
-        <article><span>02</span><h3>Фінансовий борг</h3><p>Центральний державний борг зріс із 47,28 % ВВП у 2015 році до 65,31 % у 2024 році. Це підвищує чутливість до відсоткових ставок, валютних коливань і бюджетних дефіцитів.</p></article>
-        <article><span>03</span><h3>Зовнішній сектор</h3><p>Коефіцієнт покриття імпорту експортом переважно перевищував одиницю. Це позитивно для платіжного балансу, хоча коливання цін і попиту на сировину залишаються ризиком.</p></article>
-        <article><span>04</span><h3>Соціальний і інноваційний потенціал</h3><p>Дитяча й новонароджувальна смертність переважно знижувалася, а витрати на НДДКР росли до 2023 року. Це створює сприятливі довгострокові передумови розвитку.</p></article>
-      </div>
-      <aside class="method"><p class="kicker">Методична позначка</p><h3>Як читати оцінку</h3><p>Для показників зі встановленими порогами використовуються джерела й методології. Для решти рядів виключно описується фактична динаміка; довільні мітки «норма» чи «загроза» не застосовуються.</p></aside>
-    </section>
-
-    <section class="section author-section" id="author">
-      <div class="author-card"><div class="portrait">ЛВ</div><div><p class="kicker">Про автора</p><h2>Вовенко Ліна Анатоліївна</h2><p>Студентка 1-го курсу факультету міжнародної торгівлі та права Державного торговельно-економічного університету. Спеціальність: «Міжнародні відносини та економічна дипломатія», група 1-23.</p><p class="interests">Цікаві напрями: міжнародна торгівля, світова економіка, економічна дипломатія, історія та іноземні мови.</p></div></div>
-    </section>
-
-    <section class="section sources-section" id="sources">
-      <div class="section-heading"><p class="kicker">Бібліографія</p><h2>Використані джерела</h2></div>
-      <ol class="sources"><li><a href="https://data.worldbank.org/country/uruguay" target="_blank" rel="noopener">World Bank — країна Уругвай і показники розвитку</a></li><li><a href="https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=UY" target="_blank" rel="noopener">World Bank — темп зростання реального ВВП</a></li><li><a href="https://www.imf.org/en/Countries/URY" target="_blank" rel="noopener">International Monetary Fund — сторінка країни Уругвай</a></li><li><a href="https://www.imf.org/external/datamapper/profile/URY" target="_blank" rel="noopener">IMF DataMapper — макроекономічні ряди Уругваю</a></li><li><a href="https://www.bcu.gub.uy/Estadisticas-e-Indicadores/Paginas/estadisticas-publicaciones.aspx" target="_blank" rel="noopener">Banco Central del Uruguay — статистика та публікації</a></li><li><a href="https://www.gub.uy/instituto-nacional-estadistica/" target="_blank" rel="noopener">Instituto Nacional de Estadística — офіційна статистика Уругваю</a></li></ol>
-    </section>
+    <section class="section sources-section" id="sources"><div class="section-heading reveal"><p class="kicker">Бібліографія</p><h2>Використані джерела</h2></div><ol class="sources reveal"><li><a href="https://data.worldbank.org/country/uruguay" target="_blank" rel="noopener">World Bank — індикатори розвитку Уругваю</a></li><li><a href="https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=UY" target="_blank" rel="noopener">World Bank — темп зростання реального ВВП</a></li><li><a href="https://www.imf.org/en/Countries/URY" target="_blank" rel="noopener">International Monetary Fund — сторінка Уругваю</a></li><li><a href="https://www.imf.org/external/datamapper/profile/URY" target="_blank" rel="noopener">IMF DataMapper — макроекономічні ряди</a></li><li><a href="https://www.bcu.gub.uy/Estadisticas-e-Indicadores/Paginas/estadisticas-publicaciones.aspx" target="_blank" rel="noopener">Banco Central del Uruguay — статистика</a></li><li><a href="https://www.gub.uy/instituto-nacional-estadistica/" target="_blank" rel="noopener">Instituto Nacional de Estadística — офіційна статистика</a></li></ol></section>
   </main>
-  <footer><p>© <span data-year></span> Вовенко Ліна Анатоліївна</p><a href="#top">Угору ↑</a></footer>
-  <script src="script.js"></script>
-</body>
-</html>
+  <footer><p>© <span data-year></span> Вовенко Ліна Анатоліївна</p><a href="#top">Угору ↑</a></footer><button class="back-top" type="button" aria-label="Вгору">↑</button><script src="script.js"></script>
+</body></html>
